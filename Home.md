@@ -259,10 +259,7 @@ Las secciones, o feeds, relevantes para este proyecto son:
 
     -   Datos de Benchmark ( índices de referencia para fondos ).
 
-> La actualización de la información se produce a nivel de instrumento y
-> tiene frecuencia mensual para el cálculo de las medidas de rendimiento
-> y sin frecuencia definida para el resto de datos por ser de tipo
-> estático.
+La actualización de la información se produce a nivel de instrumento y tiene frecuencia mensual para el cálculo de las medidas de rendimiento y sin frecuencia definida para el resto de datos por ser de tipo estático.
 
 La información ha de solicitarse individualmente para cada producto (“share class” ) y se recibe en una única respuesta con formato XML.
 
@@ -310,23 +307,18 @@ Solo interesan las categorías Morning Star por lo que habrá que utilizar el pa
 
 CategoryId=0
 
-> **Index Data**: Recupera los índices que han cambiado
->
-> http://edw.morningstar.com/GetIndexXML.aspx?ClientId=Unience&LegalStructureId=32&FundShareClassId=&ISIN=&Name=&OldestShareClass=&StartDate=&EndDate=&SearchInPrivateList=0&NameSearch=
->
-> Para pedir sólo indices de mercado hay que utilizar el parámetro:
+ **Index Data**: Recupera los índices que han cambiado
+
+ http://edw.morningstar.com/GetIndexXML.aspx?ClientId=Unience&LegalStructureId=32&FundShareClassId=&ISIN=&Name=&OldestShareClass=&StartDate=&EndDate=&SearchInPrivateList=0&NameSearch=
+
+Para pedir sólo indices de mercado hay que utilizar el parámetro:
 >
 > LegalStructureId=32
 >
-> El número de índices es muy elevado, por lo que es mejor hacer
-> peticiones específicas por FundShareClassId.
->
-> **DESCARGA LOS DATOS PROPIAMENTE DICHOS**
->
-> La petición es la misma para cualquier tipo de instrumento. Solo
-> permite un instrumento por petición y hay que especificar el
-> identificador Morning Star y el tipo
->
+ El número de índices es muy elevado, por lo que es mejor hacer peticiones específicas por FundShareClassId.
+
+**DESCARGA LOS DATOS PROPIAMENTE DICHOS**
+ La petición es la misma para cualquier tipo de instrumento. Solo permite un instrumento por petición y hay que especificar el identificador Morning Star y el tipo
 > http://edw.morningstar.com/DataOutput.aspx?Package=EDW&ClientId=Unience&Id=&IDTYpe=FundShareClassId&Content=FullFile&Currencies=BAS
 
 Los parámetros relevantes para la identificación son:
@@ -337,26 +329,19 @@ Los parámetros relevantes para la identificación son:
 
 -   **Paquete DR**
 
-> Todos los datos se suministran en ficheros de tipo csv que se
-> descargan mediante una petición http.
->
-> Se hacen cuatro ejecuciones diarias y quedan disponibles los ficheros
-> para cada una de ellas. Cada fichero contiene todos los datos
-> disponibles hasta el momento de la ejecución.
->
-> **Datos Maestros: Los Datos se obtienen de un Fichero comprimido en
-> formato zip que contiene ficheros csv con los siguientes contenidos:
-> Maestros de Fondos, Relación de fondo y país donde se comercializa,
-> horarios de comercialización de los fondos, comisiones**
->
-> La petición es:
+Todos los datos se suministran en ficheros de tipo csv que se descargan mediante una petición http.
+
+Se hacen cuatro ejecuciones diarias y quedan disponibles los ficheros para cada una de ellas. Cada fichero contiene todos los datos disponibles hasta el momento de la ejecución.
+
+**Datos Maestros: Los Datos se obtienen de un Fichero comprimido en formato zip que contiene ficheros csv con los siguientes contenidos:
+ Maestros de Fondos, Relación de fondo y país donde se comercializa, horarios de comercialización de los fondos, comisiones**
+
+La petición es:
 >
 > http://edw.morningstar.com/download.aspx?ClientId=Unience&action=ExtendedMasterlist
 >
-> **Listado de ficheros disponibles**
->
-> Mediante petición http se puede obtener el listado en formato xml de
-> ficheros disponibles con su url de acceso:
+**Listado de ficheros disponibles**
+Mediante petición http se puede obtener el listado en formato xml de ficheros disponibles con su url de acceso:
 >
 > http://edw.morningstar.com/GetNewDRPackageListXML.aspx?ClientId=Unience
 
@@ -366,20 +351,17 @@ La petición para obtener el fichero denominado en Euros es la siguiente:
 
 > http://edw.morningstar.com/download.aspx?ClientId=Unience&action=newdr&fileid=5
 >
-> **Ficheros de Rankings:**
->
+**Ficheros de Rankings:**
+
 > http://edw.morningstar.com/download.aspx?ClientId=Unience&action=newdr&fileid=14
 >
-> **Ficheros Datos para Índices:**
->
-> La petición para obtener el fichero denominado en Euros es la
-> siguiente:
+**Ficheros Datos para Índices:**
+La petición para obtener el fichero denominado en Euros es la siguiente:
 >
 > http://edw.morningstar.com/download.aspx?ClientId=Unience&action=newdr&fileid=27
 >
-> **Fichero de Datos de Fondos**:
->
-> Área del Rest of the World en Euros
->
+**Fichero de Datos de Fondos**:
+ > Área del 'Rest of the World' en Euros
+
 > http://edw.morningstar.com/download.aspx?ClientId=Unience&action=newdr&fileid=45
 
