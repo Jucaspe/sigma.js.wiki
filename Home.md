@@ -88,7 +88,7 @@ Entre otras, las ventajas de esta decisión son:
 
 En las siguientes imágenes se muestra la representación gráfica del modelo que se propone. Se trata básicamente del Modelo ISO 20022, seleccionando solo aquellos componentes que se han considerado necesarios.
 ![alt text](https://github.com/Finect/market-data/blob/master/Documentation/ModeloBase.xls "ISO 20022")
-
+![alt text](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1")
 La descripción de cada uno de los Componentes de Negocio ( Bussiness components) en orden alfabético es la siguiente:
 
 <table>
