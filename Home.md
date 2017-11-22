@@ -2,9 +2,9 @@
 
 2.  [Requisitos ](#requisitos)
 
-    [Requisitos funcionales](#requisitos-funcionales)
+    [Funcionales](#requisitos-funcionales)
 
-    [Requisitos técnicos](#requisitos-técnicos)
+    [Técnicos](#requisitos-técnicos)
 
 3.  [Modelo Conceptual](#modelo-conceptual)
 
@@ -18,13 +18,15 @@
 
 5.   [Acceso al servicio](#acceso-al-servicio)
 
-### Introducción
+Introducción
+============
 
-"unience market data" es la  parte de la BBDD de **FINECT** relativa a información de instrumentos financieros en general.
+"unience market data" es la  parte de la BBDD de **FINECT** relativa a información de instrumentos financieros.
 
 En un primer momento propone una solución  para Instituciones de Inversión Colectiva (IIC) particularmente para Fondos de Inversión, Sicavs, y Planes de Pensiones.
 
-### Requisitos 
+Requisitos
+==========
 
 ##### Requisitos funcionales
 
