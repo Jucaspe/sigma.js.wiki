@@ -25,28 +25,31 @@ Introducción
 
 En un primer momento propone una solución  para Instituciones de Inversión Colectiva (IIC) particularmente para Fondos de Inversión, Sicavs, y Planes de Pensiones.
 
-Requisitos
+
+Análisis
 ==========
 
-##### Requisitos funcionales
+### Funcionalidades
 
 **"unience market data"** está preparada para dar soporte a las siguientes necesidades:
 
--   Proporcionar acceso a información para cualquier tipo de instrumento financiero susceptible de ser negociado. No obstante en esta primera fase se proporcionará información sobre Fondos de Inversión, Sicavs, y Planes de pensiones.
+-   Proporcionar acceso a información para cualquier tipo de instrumento financiero susceptible de ser negociado.  
+No obstante en esta primera fase se proporcionará información sobre Fondos de Inversión, Sicavs, y Planes de pensiones.
 
--   Además de la información puramente financiera (cotizaciones, rentabilidades, riesgo, cartera, ...), puede proporcionar la información y características concretas que permitan la comercialización de cada instrumento.
+-   La información puramente financiera (cotizaciones, rentabilidades, riesgo, cartera, ...), puede proporcionar adicionalmente la información y características concretas que permitan la comercialización de cada instrumento.
 
 -   El modelo de datos es susceptible de ser ampliado, tanto en tipos de instrumentos financieros como en atributos de información asociados  a cada instrumento.
 
--   soportar múltiples orígenes de datos de forma que la información de cualquier instrumento puede proceder simultáneamente de varias fuentes.
+-   Soporta múltiples orígenes de datos de forma que la información de cualquier instrumento puede proceder simultáneamente de varias fuentes.
 
 -   En este momento integra datos procedentes de feeds de  Morning Star, Inverco y Jucaspe
 
--   Permte la agrupación de los instrumentos de acuerdo a  múltiples clasificaciones, de forma que se puedan establecer  comparaciones, crear rankings, … .
+-   Permite la agrupación de los instrumentos de acuerdo a  múltiples clasificaciones, de forma que se puedan establecer  comparaciones, crear rankings, … .
 
--   No se soprta la actualización de precios en tiempo real.La frecuencia óptima de actualización es diaria.
+-   No se soprta la actualización de precios en tiempo real.  
+La frecuencia óptima de actualización es diaria.
 
-##### Motor de BBDD.
+### Arquitectura.
 
 -   Es una BBDD de tipo relacional sin requisitos especiales.
 
@@ -63,7 +66,7 @@ Es sin embargo el estándar *ISO 20022* el que tiene un propósito más ambicios
 Este modelo desacopla las reglas de negocio (semántica o significado de los conceptos) del formato físico de los mensajes ( sintaxis ) proporcionando un lenguaje común para máquinas y personas. Este lenguaje
 está definido en un diccionario formal que permite que todos los intervinientes identifiquen los conceptos de la misma forma.
 
-##### Base del Modelo
+#### Base del Modelo
 
 Así pues, Unience Market Data adopta como base para su Modelo Conceptual de Fondos de Inversión el Modelo de Componentes de Negocio definido en ISO 20022 y lo ajusta a sus necesidades.
 
@@ -83,8 +86,8 @@ Entre otras, las ventajas de esta decisión son:
 
 -   El estándar ISO 20022 es libre para ser implementado en cualquier red. No hay que pagar ningún tipo de derecho.
 
-En las siguientes imágenes ( Fig., Fig.) se muestra la representación gráfica del modelo que se propone. Se trata básicamente del Modelo ISO 20022, seleccionando solo aquellos componentes que se han considerado
-necesarios.
+En las siguientes imágenes se muestra la representación gráfica del modelo que se propone. Se trata básicamente del Modelo ISO 20022, seleccionando solo aquellos componentes que se han considerado necesarios.
+![alt text](https://github.com/Finect/market-data/blob/master/Documentation/ModeloBase.xls "ISO 20022")
 
 La descripción de cada uno de los Componentes de Negocio ( Bussiness components) en orden alfabético es la siguiente:
 
